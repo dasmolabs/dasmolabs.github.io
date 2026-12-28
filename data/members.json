@@ -92,20 +92,6 @@
       "thesis": ""
     },
     {
-      "name_ko": "김은성",
-      "name_en": "Kim, Eunseong",
-      "group": "alumni",
-      "level": "Undergraduate",
-      "photo": "/assets/uploads/members/증명사진_김은성.jpg",
-      "email": "",
-      "affiliation": "동아대학교 도시공학과",
-      "period": "2026. 9. ~ 현재",
-      "grad_year": "",
-      "degree": "",
-      "thesis": "",
-      "interests": []
-    },
-    {
       "name_ko": "이수현",
       "name_en": "Lee, Soohyeon",
       "group": "current",
@@ -131,6 +117,20 @@
       "grad_year": "2026. 8.",
       "degree": "공학사",
       "thesis": ""
+    },
+    {
+      "name_ko": "김은성",
+      "name_en": "Kim, Eunseong",
+      "group": "alumni",
+      "level": "Undergraduate",
+      "photo": "/assets/uploads/members/증명사진_김은성.jpg",
+      "email": "euncastle524@gmail.com",
+      "affiliation": "동아대학교 도시공학과",
+      "period": "2026. 9. ~ 현재",
+      "grad_year": "",
+      "degree": "",
+      "thesis": "",
+      "interests": []
     },
     {
       "name_ko": "이준휘",
