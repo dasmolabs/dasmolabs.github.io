@@ -87,20 +87,6 @@
       "degree": ""
     },
     {
-      "name_ko": "김은성",
-      "name_en": "Kim, Eunseong",
-      "group": "alumni",
-      "level": "Undergraduate",
-      "photo": "/assets/uploads/members/증명사진_김은성.jpg",
-      "email": "",
-      "affiliation": "Undergraduate, Dept. of Urban Engineering, Dong-A University",
-      "period": "Sep 2026 – Present",
-      "grad_year": "",
-      "degree": "",
-      "thesis": "",
-      "interests": []
-    },
-    {
       "name_ko": "이수현",
       "name_en": "Lee, Soohyeon",
       "group": "current",
@@ -125,6 +111,20 @@
       "period": "Dec 2025 – Aug 2026",
       "grad_year": "Aug 2026",
       "degree": "B.S."
+    },
+    {
+      "name_ko": "김은성",
+      "name_en": "Kim, Eunseong",
+      "group": "alumni",
+      "level": "Undergraduate",
+      "photo": "/assets/uploads/members/증명사진_김은성.jpg",
+      "email": "",
+      "affiliation": "Undergraduate, Dept. of Urban Engineering, Dong-A University",
+      "period": "Sep 2026 – Present",
+      "grad_year": "",
+      "degree": "",
+      "thesis": "",
+      "interests": []
     },
     {
       "name_ko": "이준휘",
